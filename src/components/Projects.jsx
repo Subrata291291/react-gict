@@ -24,6 +24,8 @@ import photography from '../assets/images/photography.jpg';
 import photographyLarge from '../assets/images/photography.png';
 import vincentarena from '../assets/images/vincentacademy.png';
 import VincentArenaLarge from '../assets/images/vincentacademyLg.png';
+import revon from '../assets/images/revon.png';
+import revonLg from '../assets/images/revon-lg.png';
 
 const projects = [
   {
@@ -91,6 +93,12 @@ const projects = [
     image: vincentarena,
     largeImage: VincentArenaLarge,
     liveLink: 'https://stvincentcbseburdwan.org/',
+  },
+  {
+    title: 'revon',
+    image: revon,
+    largeImage: revonLg,
+    liveLink: 'https://mydem028.unaux.com/',
   }
 ];
 
