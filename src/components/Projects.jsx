@@ -94,12 +94,12 @@ const projects = [
     largeImage: VincentArenaLarge,
     liveLink: 'https://stvincentcbseburdwan.org/',
   },
-  {
-    title: 'revon',
-    image: revon,
-    largeImage: revonLg,
-    liveLink: 'https://mydem028.unaux.com/',
-  }
+  // {
+  //   title: 'revon',
+  //   image: revon,
+  //   largeImage: revonLg,
+  //   liveLink: 'https://mydem028.unaux.com/',
+  // }
 ];
 
 const sliderSettings = {
