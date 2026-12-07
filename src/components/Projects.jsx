@@ -64,12 +64,12 @@ const projects = [
     largeImage: musicLarge,
     liveLink: 'https://musicsbox.netlify.app',
   },
-  {
-    title: 'Portfolio',
-    image: portfolio,
-    largeImage: portfolioLarge,
-    liveLink: 'https://subratahaldar.netlify.app',
-  },
+  // {
+  //   title: 'Portfolio',
+  //   image: portfolio,
+  //   largeImage: portfolioLarge,
+  //   liveLink: 'https://subratahaldar.netlify.app',
+  // },
   {
     title: 'Vincent',
     image: vincent,
